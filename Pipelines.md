@@ -52,7 +52,7 @@ pipeline.launch();
   Does graph coarsening.
   Types of coarsening:
   1. matching:  
-     random, hard
+     random, hard, edmonds
   
   Count (optional): how many times you want to perform coarsening, default = 1.  
   Example:
@@ -98,6 +98,7 @@ pipeline.launch();
   Performs graph conversion.  
   List of conversions:
   1. `undirected` - converts this graph to undirected one
+  1. `unweighted` - converts this graph to unweighted one
 * graph_export_edges
   ```yaml
   graph_export_edges: file_name
