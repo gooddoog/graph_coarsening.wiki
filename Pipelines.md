@@ -97,7 +97,7 @@ pipeline.launch();
   ```
   Performs graph conversion.  
   List of conversions:
-  1. `unweighted` - converts this graph to unweighted one
+  1. `undirected` - converts this graph to undirected one
 * graph_export_edges
   ```yaml
   graph_export_edges: file_name
