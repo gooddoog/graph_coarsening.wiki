@@ -1,5 +1,5 @@
 ## What are pipelines ##
-Pipelines desсribe sequence of action that you want to automate such as reading from file, writing to file, coarsening, characteristics evaluation and so on.
+Pipelines describe sequence of actions that you want to automate such as reading from file, writing to file, coarsening, characteristics evaluation and so on.
 
 ## How to use pipelines ##
 
@@ -13,7 +13,7 @@ my_pipeline:
 
 Note: you can define multiple pipelines in one file.
 
-After that you can write combation of supported functions (cf. Functions section). Each function should be written after two spaces and dash.
+After that you can write combination of supported functions (cf. Functions section). Each function should be written after two spaces and dash. Parameters of the function should not have dash.
 
 ```yaml
 my_pipeline:
@@ -50,7 +50,7 @@ pipeline.launch();
   coarsening: coarsening_type
   ```
   Does graph coarsening.
-  Types of corsening:
+  Types of coarsening:
   1. matching:  
      random, hard
   
@@ -89,7 +89,8 @@ pipeline.launch();
   ```yaml
   table_output: file_name
   ```
-  Creates table with configuration described in `scripts/pipelines_table.py`
+  Creates table with configuration described in `scripts/pipelines_table.py`  
+  Note: Before export itself you need to calculate characteristics (cf. evaluate function)
 * convert
   ```yaml
   convert: convert_type
