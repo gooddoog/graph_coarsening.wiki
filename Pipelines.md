@@ -1,5 +1,5 @@
 ## What are pipelines ##
-Pipelines desribe sequence of action that you want to automate such as reading from file, writing to file, coarsening, characteristics evaluation and so on.
+Pipelines desсribe sequence of action that you want to automate such as reading from file, writing to file, coarsening, characteristics evaluation and so on.
 
 ## How to use pipelines ##
 
@@ -68,7 +68,7 @@ pipeline.launch();
   Evaluates the following characteristic for the table described in `scripts/pipelines_table.py`  
   Warning: All functions in pipeline are processing one by one, so this function will evaluate characteristic when it is called.  
   List of characteristics:  
-  1. `pipeline_time` - time (starting from PipelineParser constructor call)
+  [1]. `pipeline_time` - time (starting from PipelineParser constructor call)
   1. `vertexes` - number of vertexes in graph
   1. `edges` - number of edges in graph
   1. `avg_vertex_degree` - average degree of vertexes
