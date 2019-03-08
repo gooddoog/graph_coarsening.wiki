@@ -20,7 +20,7 @@ Note:
   Linux (Debian): `sudo apt install python3`  
   Windows: https://www.python.org/downloads/  
 - For clang compiler you need to install this library:  
-  Linux (Debian): `sudo apt-get install libiomp-dev`  
+  Linux (Debian): `sudo apt install libiomp-dev`  
 - Necessary libraries for Python: (pip installation : `sudo apt install python3-pip`)  
   If Python 3.x is default Python in your system you may use `pip` instead of `pip3` as well as `python` instead of `python3`  
   - code style checking:  
