@@ -54,7 +54,7 @@ For Windows:
 `python build.py <command>`  
 
 
-| Description | Command |
+| **Description** | **Command** |
 | --- | -------- |
 | Code style checking | `lint` |
 | Library build | `build <compiler>` |
@@ -65,4 +65,4 @@ For Windows:
 | Draw asymptotic graphics | `asymp <compiler> <args>` |
 | Run pipelines | `pipelines <compiler>` |
 
-Note: default compiler is g++
+Note: the default compiler is g++
