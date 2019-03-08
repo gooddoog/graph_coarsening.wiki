@@ -89,6 +89,9 @@ pipeline.launch();
   ```yaml
   table_output: file_name
   ```
+  Attributes:
+  * append: 0 - false, 1 - true. If you want to append new result without erasing previous ones, you should choose 1, 0 overwise.
+
   Creates table with configuration described in `scripts/pipelines_table.py`  
   Note: Before export itself you need to calculate characteristics (cf. evaluate function)
 * convert
